@@ -12,10 +12,9 @@ Repository (nhà kho) hay được gọi tắt là Repo đơn giản là nơi ch
 Khi muốn công khai nội dung công việc mà bản thân đã làm trên local repository, thì sẽ upload lên remote repository rồi công khai. Thêm nữa, thông qua remote repository cũng có thể lấy về nội dung công việc của người khác.
 
 * Có 2 cách tạo Local Repository mà mình có sẵn: 
+> Cách 1: tạo 1 repo hoàn toàn mới.
 
-Cách 1: tạo 1 repo hoàn toàn mới.
-
-Cách 2: sao chép remote repo rồi tạo.
+> Cách 2: sao chép remote repo rồi tạo.
 
 2. **Commit**: 
 
