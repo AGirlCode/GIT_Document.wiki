@@ -37,7 +37,7 @@ Sử dụng commit để thấy được lịch sử thay đổi của 1 nội d
 8. **Rebase**:
 9. **Pull request, Fork**: 
 # [II. Cài đặt Git](https://github.com/AGirlCode/GIT_Document/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Git)
-# III. Khởi tạo Git
-# IV. Git Configuration
-# V. Git Branch
-# VI. Git on the Server
+# [III. Khởi tạo Git](https://github.com/AGirlCode/GIT_Document/wiki/Kh%E1%BB%9Fi-t%E1%BA%A1o-Git)
+# [IV. Git Configuration](https://github.com/AGirlCode/GIT_Document/wiki/Git-Configuration)
+# [V. Git Branch](https://github.com/AGirlCode/GIT_Document/wiki/Git-Branch)
+# [VI. Git on the Server](https://github.com/AGirlCode/GIT_Document/wiki/Git-on-the-Server)
