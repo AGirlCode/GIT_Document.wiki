@@ -1,6 +1,9 @@
 Welcome to the GIT_Document wiki!
 # I. GIT
 GIT là một phần mềm quản lý mã nguồn phân tán. Hiện nay Git trở thành một trong các phần mềm quản lý mã nguồn phổ biến nhất.
+
+Hiện tại có rất nhiều IDE hỗ trợ tích hợp GIT trong đó như Visual studio, Android studio... với giao diện khá thân thiện và dễ sử dụng. Tuy nhiên mình vẫn muốn giới thiệu với các bạn các thao tác với git sử dụng Command line để các bạn hiểu sâu, hiểu rõ hơn về bản chất của git.
+
 Các khái niệm liên quan: 
 1. **Repository** (Gọi tắt là Repo)
 
@@ -31,6 +34,19 @@ Sử dụng commit để thấy được lịch sử thay đổi của 1 nội d
 3. **Branch**: 
 4. **Clone**: 
 5. **Push**: 
+
+Push là thao tác đẩy các commit dưới local của nhánh hiện tại lên remote. _Lưu ý trước khi push phải thực hiện fetch (kiểm tra các commit mới trên remote mà nhánh mình chưa có, rồi sau đó pull (lấy về) mới thực hiện push._ **Fetch => Pull => Push**
+
+> git fetch branch_name (ex: git fetch master)
+
+> git pull remote_name branch_name (ex: git pull origin master)
+
+* Push thường (Toàn bộ các commit): _**git push origin branch_name**_
+
+* Force push( thay thế toàn bộ nhánh branch_name trên remote thành nhánh branch_name local, giống hết cả history): _**git push remote_name branch_name -f**_
+
+ex: git push origin master -f => Thực hiện xóa nhánh master trên remote, và đẩy nhánh master ở dưới local lên thay thế
+
 6. **Pull**: 
 7. **Merge**: 
 8. **Rebase**:
